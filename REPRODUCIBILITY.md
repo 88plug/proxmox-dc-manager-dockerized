@@ -8,7 +8,7 @@ A build is uniquely determined by:
 
 | Input                                | Pinning                                                                                 | Drift risk                    |
 | ------------------------------------ | --------------------------------------------------------------------------------------- | ----------------------------- |
-| `proxmox-datacenter-manager_1.1-1.iso` | sha256 in Dockerfile (`PDM_ISO_SHA256`) + GPG signature (`PROXMOX_KEY_FPR`)             | Frozen by Proxmox until next release |
+| `proxmox-datacenter-manager_1.2-1.iso` | sha256 in Dockerfile (`PDM_ISO_SHA256`) + GPG signature (`PROXMOX_KEY_FPR`)             | Frozen by Proxmox until next release |
 | `proxmox-datacenter-manager` `1.1.7`  | Exact version in Dockerfile (`PDM_PKG_VERSION`, `PDM_UI_PKG_VERSION`) + apt GPG against the pinned release key, then `apt-mark hold` | Frozen until `pdm-version-detector` bumps the pin |
 | Proxmox Trixie release GPG key       | sha256 in Dockerfile (`PROXMOX_KEY_SHA256`) + fingerprint check                          | Frozen until Proxmox rotates the key |
 | s6-overlay v3                        | Version in Dockerfile (`S6_OVERLAY_VERSION`) + sha256 sidecar from upstream release      | Frozen until we bump          |

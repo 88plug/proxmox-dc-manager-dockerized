@@ -20,8 +20,8 @@
 # ===========================================================================
 FROM debian:trixie-slim AS extractor
 
-ARG PDM_ISO_URL=http://download.proxmox.com/iso/proxmox-datacenter-manager_1.1-1.iso
-ARG PDM_ISO_SHA256=11a55a069ba564220bd986241b57920a83781d40be18d6f2bf7b9b12696ae2cc
+ARG PDM_ISO_URL=http://download.proxmox.com/iso/proxmox-datacenter-manager_1.2-1.iso
+ARG PDM_ISO_SHA256=b55331d46db602e309853ae47b5ff472f1a023bb54cd7d3ae750935d489c3e0d
 # Proxmox Trixie release signing key. Fetched live, but sha256-pinned and the
 # OpenPGP fingerprint is re-verified after import. Rotation = bump both pins.
 # Key fingerprint: 24B30F06ECC1836A4E5EFECBA7BCD1420BFE778E
@@ -445,7 +445,7 @@ LABEL org.opencontainers.image.title="Proxmox Datacenter Manager (community Dock
       com.proxmox.product="pdm" \
       com.proxmox.pdm.version="${PDM_PKG_VERSION}" \
       com.proxmox.pdm.ui.version="${PDM_UI_PKG_VERSION}" \
-      com.proxmox.iso.release="1.1" \
+      com.proxmox.iso.release="1.2" \
       com.proxmox.iso.isorelease="1" \
       com.proxmox.upstream.source="https://git.proxmox.com/?p=proxmox-datacenter-manager.git;a=summary" \
       com.proxmox.upstream.url="https://pdm.proxmox.com/" \

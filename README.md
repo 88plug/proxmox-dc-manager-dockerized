@@ -29,8 +29,8 @@ The Debian base is separately rolled forward to current Trixie security state in
 - Tmpfs: `/run/proxmox-datacenter-manager`
 - Architecture: `linux/amd64` only (PDM has no upstream arm64 build)
 - PDM package version: `1.1.7` — installed from the official `pdm-no-subscription` repository, GPG-verified against the same pinned Proxmox release key as the ISO, pinned and held so a rebuild can't drift it
-- ISO: `proxmox-datacenter-manager_1.1-1.iso` (PDM 1.1, ISO release 1)
-  - sha256 `11a55a069ba564220bd986241b57920a83781d40be18d6f2bf7b9b12696ae2cc`
+- ISO: `proxmox-datacenter-manager_1.2-1.iso` (PDM 1.2, ISO release 1)
+  - sha256 `b55331d46db602e309853ae47b5ff472f1a023bb54cd7d3ae750935d489c3e0d`
   - GPG-signed by `24B30F06ECC1836A4E5EFECBA7BCD1420BFE778E` (Proxmox Trixie Release Key); the build verifies the detached signature with gpgv before unpacking
 
 ## Quickstart
